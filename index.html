@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f3ee" />
+  <meta name="description" content="Discover beautifully crafted orna and intimates at Aabha, Chittagong." />
+  <title>Aabha — Orna & Intimates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="feedback.css" />
+</head>
+<body>
+  <div class="announcement">A little something beautiful, delivered to your door <span>✦</span> Nationwide delivery across Bangladesh</div>
+  <header class="site-header">
+    <button class="icon-button menu-toggle" aria-label="Open menu">☰</button>
+    <a class="brand" href="#home"><span class="brand-mark">a</span><span>AABHA<small>ORNAMENTS & INTIMATES</small></span></a>
+    <nav class="main-nav"><a href="#shop" data-category="orna">Orna</a><a href="#shop" data-category="innerwear">Innerwear</a><a href="#story">Our story</a><a href="#feedback">Kind words</a></nav>
+    <div class="header-actions"><button class="icon-button search-toggle" aria-label="Search">⌕</button><button class="icon-button account-toggle" aria-label="Your account">♙</button><button class="bag-button" aria-label="Shopping bag">Bag <span id="bag-count">0</span></button></div>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">ORNAMENT FOR YOUR EVERYDAY · CHATTOGRAM</p><h1>A little<br/>drape of <em>you.</em></h1><p class="hero-desc">Light-catching colour, soft cotton, handpicked prints. Find the orna that makes an ordinary day feel like yours.</p><a class="button button-dark" href="#shop">Shop the orna edit <span>↗</span></a><div class="hero-note"><span class="spark">✳</span> Thoughtfully selected, always</div></div>
+      <div class="hero-image"><img src="https://twelvebd.com/cdn/shop/files/HN-DUP-TW24-06A-59302_2.jpg?v=1756709981&width=1440" alt="Teal printed orna draped over a simple outfit"/><div class="image-tag">THE ORNA EDIT <span>NO. 01</span></div><div class="hero-stamp">A little<br/>more you <span>✳</span></div></div>
+      <div class="hero-side-label">AABHA · EST. IN CHATTOGRAM</div>
+    </section>
+    <section class="intro-strip"><span>01 / OUR POINT OF VIEW</span><p>Everyday softness. Occasion-worthy <em>detail.</em></p><span>SCROLL TO EXPLORE ↓</span></section>
+    <section class="shop-section" id="shop"><div class="section-heading"><div><p class="eyebrow">AABHA PICKS</p><h2>Find your <em>feeling.</em></h2></div><a class="text-link" href="#shop">View all pieces ↗</a></div>
+      <div class="filters"><div class="filter-tabs"><button class="filter active" data-filter="all">All pieces <span>10</span></button><button class="filter" data-filter="orna">Orna <span>06</span></button><button class="filter" data-filter="innerwear">Innerwear <span>04</span></button></div><button class="sort-button">Sort: Featured⌄</button></div>
+      <div class="product-grid" id="products"></div>
+    </section>
+    <section class="story-section" id="story"><div class="story-image"><img src="https://images.unsplash.com/photo-1603217192097-13c306522271?auto=format&fit=crop&w=1000&q=85" alt="Intricate gold jewelry details"/></div><div class="story-copy"><p class="eyebrow">A NOTE FROM CHATTOGRAM</p><h2>From our family<br/>to <em>your story.</em></h2><p>Aabha began with a simple love for pieces that make a woman feel like herself. From our little corner at Central Plaza, Chattogram, we choose each design by hand, so finding something special feels personal.</p><a class="text-link" href="#shop">A little more about us ↗</a><div class="story-seal">LOCAL<br/>LOVE <span>✳</span></div></div></section>
+    <section class="feedback-section" id="feedback"><div class="feedback-head"><div><p class="eyebrow">KIND WORDS, AABHA STYLE</p><h2>Worn with <em>love.</em></h2></div><a class="text-link" href="#share-feedback">Leave us a note ↗</a></div><p class="feedback-preview-note">STOREFRONT PREVIEW · Sample reviews below should be replaced with verified customer feedback.</p><div class="feedback-grid" id="feedback-list"></div><form class="feedback-form" id="share-feedback"><div><p class="eyebrow">A NOTE FROM YOU</p><h3>How did it feel?</h3></div><label>Your name<input name="name" placeholder="Name" required></label><label>Your note<textarea name="text" placeholder="Tell us what you loved" maxlength="240" required></textarea></label><button class="button button-dark">Share your note <span>↗</span></button></form></section>
+    <section class="newsletter"><p class="eyebrow">AABHA NOTES</p><h2>A softer kind of <em>inbox.</em></h2><p>New pieces, thoughtful styling, and little treats from Chattogram.</p><form id="newsletter-form"><input type="email" placeholder="Your email address" required/><button aria-label="Subscribe">↗</button></form><small id="newsletter-msg">No noise, just the good things.</small></section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">a</span><span>AABHA<small>ORNAMENTS & INTIMATES</small></span></a><span>CHITTAGONG, BANGLADESH</span><span>© 2025 AABHA · MADE WITH CARE</span></footer>
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cart-drawer"><div class="drawer-head"><div><p class="eyebrow">YOUR EDIT</p><h2>Your bag <span id="drawer-count">(0)</span></h2></div><button class="close-button" aria-label="Close">×</button></div><div class="drawer-body" id="cart-items"></div><div class="drawer-foot"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">৳0</strong></div><p>Delivery fee calculated at checkout.</p><button class="button button-dark checkout-button">Continue to checkout <span>↗</span></button><button class="continue-shopping">Keep exploring</button></div></aside>
+  <section class="modal" id="account-modal"><button class="close-button modal-close" aria-label="Close">×</button><p class="eyebrow">YOUR AABHA ACCOUNT</p><h2>A little space<br/>that's <em>yours.</em></h2><p>Sign in to keep track of your orders and find your favourites again.</p><form id="account-form"><label>Email or phone number<input type="text" placeholder="name@email.com or 01XXXXXXXXX" required /></label><button class="button button-dark">Continue <span>↗</span></button></form><button class="text-link account-track">Track an order ↗</button><div class="account-orders" id="account-orders"></div></section>
+  <section class="modal checkout-modal" id="checkout-modal"><button class="close-button modal-close" aria-label="Close">×</button><p class="eyebrow">JUST A FEW DETAILS</p><h2>Make it <em>yours.</em></h2><form id="checkout-form"><div class="form-grid"><label>Full name<input name="name" required placeholder="Your name"/></label><label>Phone number<input name="phone" required placeholder="01XXXXXXXXX"/></label><label class="full">Delivery address<input name="address" required placeholder="House, road, area, city"/></label><label>City<select name="city"><option>Chattogram</option><option>Dhaka</option><option>Other</option></select></label><label>Payment<select name="payment" id="payment-select"><option value="Cash on delivery">Cash on delivery</option><option value="bKash">bKash</option><option value="Credit or debit card">Credit or debit card</option></select></label></div><p class="payment-method-note" id="payment-method-note">Pay your delivery partner when your order arrives.</p><div class="checkout-total"><span>Total including delivery</span><strong id="checkout-total">৳0</strong></div><p class="payment-note">Payment choices are shown for preview. A live bKash or card transaction requires merchant gateway setup; this prototype does not charge you.</p><button class="button button-dark">Place order <span>↗</span></button></form></section>
+  <section class="modal tracking-modal" id="tracking-modal"><button class="close-button modal-close" aria-label="Close">×</button><p class="eyebrow">YOUR ORDER, IN THE KNOW</p><h2>Order <em>tracking.</em></h2><p>Enter your order number to check its latest status.</p><form id="tracking-form"><label>Order number<input name="order" placeholder="e.g. AAB-123456" required /></label><button class="button button-dark">Track order <span>↗</span></button></form><div id="tracking-result"></div></section>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
